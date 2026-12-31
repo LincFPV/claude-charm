@@ -1,0 +1,5 @@
+.pio/
+__pycache__/
+# Firmware dumps: someone else's software, and they can hold saved settings such as Wi-Fi details
+backup/
+*.bin
